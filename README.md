@@ -1,4 +1,4 @@
-# ProFolio - Personal Portfolio
+# Business Portfolio
 
 A professional, responsive, and fully customizable personal portfolio website. Built with a focus on performance, aesthetics, and ease of management through an integrated admin dashboard.
 
