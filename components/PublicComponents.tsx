@@ -43,7 +43,7 @@ export const Header: React.FC = () => {
           
           {/* Mobile menu button */}
           <div className="md:hidden flex items-center">
-             <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="p-2 text-gray-600 dark:text-gray-300">
+             <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="p-2 text-gray-600 dark:text-gray-300" title="Toggle menu">
                <Icons.Menu className="w-6 h-6" />
              </button>
           </div>
@@ -318,6 +318,7 @@ export const Footer: React.FC = () => {
             <button 
               onClick={() => setShowLogin(false)}
               className="absolute top-4 right-4 text-gray-400 hover:text-gray-600 dark:hover:text-gray-200"
+              title="Close login dialog"
             >
               <Icons.X className="w-5 h-5" />
             </button>
